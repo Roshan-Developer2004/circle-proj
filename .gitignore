@@ -1,0 +1,22 @@
+# Build output
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.suo
+*.user
+*.aps
+*.ncb
+*.sdf
+*.opensdf
+ipch/
+Debug/
+Release/
+x64/
+x86/
+.vs/
+
+# Build scripts (not needed for submission)
+build.bat
+build_log.txt
+compile_log.txt
